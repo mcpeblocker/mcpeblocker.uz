@@ -10,6 +10,11 @@
   @apply list-none;
 }
 
+/* Post images: centered, at most 75% of the column on desktop, full width below lg */
+.prose img {
+  @apply mx-auto lg:max-w-[75%];
+}
+
 html {
   scroll-behavior: smooth;
   -ms-overflow-style: none; /* IE and Edge */
